@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — TubeLaunch</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1d1d1f; background: #fff; line-height: 1.6; padding: 24px; max-width: 720px; margin: 0 auto; }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+        .date { color: #86868b; font-size: 14px; margin-bottom: 32px; }
+        h2 { font-size: 20px; font-weight: 600; margin: 28px 0 12px; }
+        h3 { font-size: 17px; font-weight: 600; margin: 20px 0 8px; }
+        p, li { font-size: 15px; margin-bottom: 12px; }
+        ul { padding-left: 20px; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+        th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e5e5; }
+        th { font-weight: 600; background: #f5f5f7; }
+        a { color: #0066cc; text-decoration: none; }
+        .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e5e5e5; color: #86868b; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective Date: March 3, 2026</p>
+
+    <p>TubeLaunch ("we", "our", "the App") respects your privacy. This Privacy Policy explains what information the App accesses, how it is used, and your choices.</p>
+
+    <h2>1. Information We Access</h2>
+
+    <h3>Photo Library</h3>
+    <p>The App accesses your photo library to display and upload videos you select. Videos are uploaded directly to your YouTube channel. We do not copy, store, or transmit your videos to any server other than YouTube.</p>
+
+    <h3>Google Account Information</h3>
+    <p>When you sign in with Google, the App receives your name, email address, and profile photo for display purposes. This information is used only within the App and is not shared with third parties.</p>
+
+    <h3>Video Metadata</h3>
+    <p>The App reads video metadata (date, duration, resolution, file size) from your photo library to generate titles and display information. Location metadata may be used if available. This metadata is processed on-device and is not sent to any server other than YouTube as part of the upload.</p>
+
+    <h3>Purchase History</h3>
+    <p>The App uses StoreKit to manage subscriptions. Purchase status is verified on-device through Apple's StoreKit 2 framework. We do not have access to your payment details.</p>
+
+    <h3>Crash and Performance Data</h3>
+    <p>The App uses Apple's MetricKit framework to collect anonymized crash diagnostics and performance metrics. This data is not linked to your identity and is used solely to improve app stability.</p>
+
+    <h2>2. Data We Collect</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Data Type</th>
+                <th>Linked to You</th>
+                <th>Used for Tracking</th>
+                <th>Purpose</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Photos &amp; Videos</td>
+                <td>No</td>
+                <td>No</td>
+                <td>Upload to your YouTube channel</td>
+            </tr>
+            <tr>
+                <td>Email Address</td>
+                <td>Yes</td>
+                <td>No</td>
+                <td>Account display (Google Sign-In)</td>
+            </tr>
+            <tr>
+                <td>Name</td>
+                <td>Yes</td>
+                <td>No</td>
+                <td>Profile display (Google Sign-In)</td>
+            </tr>
+            <tr>
+                <td>Purchase History</td>
+                <td>Yes</td>
+                <td>No</td>
+                <td>Subscription status</td>
+            </tr>
+            <tr>
+                <td>Crash Data</td>
+                <td>No</td>
+                <td>No</td>
+                <td>App stability</td>
+            </tr>
+            <tr>
+                <td>Performance Data</td>
+                <td>No</td>
+                <td>No</td>
+                <td>App performance</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>3. How Your Data Is Used</h2>
+    <ul>
+        <li><strong>Video uploads</strong> — Videos are sent directly from your device to YouTube using the YouTube Data API v3. We act only as a conduit.</li>
+        <li><strong>Upload history</strong> — A record of uploaded video titles and YouTube IDs is stored locally on your device to enable duplicate detection. This data is not transmitted externally.</li>
+        <li><strong>Preferences</strong> — Your settings (naming format, privacy default, Wi-Fi only mode) are stored locally on-device using UserDefaults.</li>
+        <li><strong>Authentication tokens</strong> — OAuth tokens are stored securely in the iOS Keychain and are used only to communicate with YouTube on your behalf.</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <p>The App uses the following third-party services:</p>
+    <ul>
+        <li><strong>Google Sign-In</strong> — for YouTube authentication. Subject to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+        <li><strong>YouTube Data API v3</strong> — for video uploads and channel queries. Subject to <a href="https://www.youtube.com/t/terms">YouTube's Terms of Service</a>. You can revoke TubeLaunch's access at any time via <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>.</li>
+    </ul>
+
+    <h2>5. Data Storage and Security</h2>
+    <ul>
+        <li>All user data is stored locally on your device.</li>
+        <li>Authentication tokens are stored in the iOS Keychain, Apple's secure credential storage.</li>
+        <li>All network communication uses HTTPS encryption.</li>
+        <li>We do not operate any backend servers. There is no server-side data storage.</li>
+    </ul>
+
+    <h2>6. Data Retention and Deletion</h2>
+    <p>All app data is stored on your device. To delete all data:</p>
+    <ul>
+        <li>Delete the TubeLaunch app from your device — this removes all local data including upload history and preferences.</li>
+        <li>Revoke access via <a href="https://myaccount.google.com/permissions">Google Account Permissions</a> to disconnect your YouTube account.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>TubeLaunch is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us.</p>
+
+    <h2>8. Your Rights</h2>
+    <p>Since all data is stored locally on your device, you have full control over your data at all times. You can:</p>
+    <ul>
+        <li>View your upload history within the App</li>
+        <li>Sign out to clear your Google account information from the App</li>
+        <li>Delete the App to remove all stored data</li>
+        <li>Revoke YouTube access via your Google Account settings</li>
+    </ul>
+
+    <h2>9. Tracking</h2>
+    <p>TubeLaunch does not track you. We do not use advertising identifiers, analytics SDKs, or any form of cross-app tracking. The App does not contain any advertisements.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be reflected by updating the "Effective Date" at the top of this page. Continued use of the App constitutes acceptance of the updated policy.</p>
+
+    <h2>11. Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:support@tubelaunch.com">support@tubelaunch.com</a>.</p>
+
+    <div class="footer">
+        <p>&copy; 2026 TubeLaunch. All rights reserved.</p>
+    </div>
+</body>
+</html>
